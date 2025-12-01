@@ -1,0 +1,64 @@
+/* All Common Css Start  */
+*{
+    margin: 0;
+    padding:0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style-type: none;
+}
+a,a:hover{
+text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p{
+    margin: 0;
+    padding: 0;
+    line-height: 0 .8;
+    
+}
+/* All Common Css End  */
+/* Header Part CSS Start  */
+.navbar{
+    position: fixed;
+    left:0;
+    top:0;
+    width: 100%;
+}
+.nav-link{
+    color: #ddd;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Oswald", sans-serif;
+}
+.nav-link:hover{
+    color: #ddd;
+}
+.socialPart a{
+    margin: 0 8px;
+    color: #ddd;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Oswald", sans-serif;
+}
+    
+
+/* Header Part CSS End  */
+/* Banner Part Start  */
+#bannerPart {
+    padding-top: 340px;
+    padding-bottom: 100px;
+    background: url(../images/pic.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+   
+}
+
+/* Banner Part End  */
