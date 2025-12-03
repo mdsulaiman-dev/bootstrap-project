@@ -1,64 +1,144 @@
-/* All Common Css Start  */
-*{
+/* All Common CSS Start  */
+* {
     margin: 0;
-    padding:0;
+    padding: 0;
     outline: 0;
     box-sizing: border-box;
 }
-ul,ol{
+
+ul,
+li {
     list-style-type: none;
 }
-a,a:hover{
-text-decoration: none;
+
+a,
+a:hover {
+    text-decoration: none;
+     display:inline-block;
 }
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p{
-    margin: 0;
-    padding: 0;
-    line-height: 0 .8;
-    
-}
-/* All Common Css End  */
-/* Header Part CSS Start  */
-.navbar{
+
+/* All Common CSS End  */
+/* Header Part Start  */
+.navbar {
     position: fixed;
-    left:0;
-    top:0;
+    left: 0;
+    top: 0;
     width: 100%;
 }
-.nav-link{
+
+.nav-link {
     color: #ddd;
     font-size: 16px;
-    font-weight: 400;
+    font-weight: 400px;
     font-family: "Oswald", sans-serif;
 }
-.nav-link:hover{
+
+.nav-link:hover {
     color: #ddd;
+
 }
-.socialPart a{
+
+.logo a {
     margin: 0 8px;
     color: #ddd;
     font-size: 16px;
-    font-weight: 400;
+    font-weight: 400px;
     font-family: "Oswald", sans-serif;
 }
-    
 
-/* Header Part CSS End  */
+/* Header Part End  */
 /* Banner Part Start  */
 #bannerPart {
-    padding-top: 340px;
+    padding: 340px 0;
     padding-bottom: 100px;
     background: url(../images/pic.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-   
 }
 
+.bannerText h3 {
+    font-size: 27px;
+    font-weight: 400px;
+    color: #ddd;
+    font-family: "Oswald", sans-serif;
+    ;
+
+}
+
+.bannerText h1 {
+    font-size: 60px;
+    font-weight: 600px;
+    color: #ddd;
+    font-family: "Oswald", sans-serif;
+    padding: 30px 0;
+    position:relative;
+    
+
+}
+
+.bannerText h1::after {
+    position: absolute;
+    height: 4px;
+    width: 58px;
+    background: #fff;
+    right: 101px;
+    bottom: 38px;
+    content: "";
+}
+.bannerText p {
+    width: 605px;
+    font-size: 16px;
+    font-weight: 400px;
+    color: #ddd;
+    font-family: "Oswald", sans-serif;
+    line-height: 24px;
+    padding-right: 109px;
+    padding-bottom: 50px;
+}
+
+.bannerText a {
+    margin: 0px;
+    padding:13px 25px;
+    background: #fff;
+    color:#000;
+    font-weight: 400px;
+    font-size: 16px;
+     font-family: "Oswald", sans-serif;
+     display:inline-block;
+
+}
+.socialIcon{
+    display: flex;
+    
+}
+
+
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
+/* Banner Part End  */
+
+/* Banner Part Start  */
 /* Banner Part End  */
